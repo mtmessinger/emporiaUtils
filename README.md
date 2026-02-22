@@ -16,7 +16,18 @@ cp .env.sample .env
 python get_usage.py
 ```
 
-Output shows circuits that exceeded the configured thresholds, sorted by usage.
+Output shows circuits that exceeded the configured thresholds, sorted by usage:
+
+```
+Total        50.99 kwh
+Heat Pump    32.55 kwh  64%
+V18           6.22 kwh  12%
+Range         2.77 kwh   5%
+Unmonitored   2.37 kwh   5%
+```
+
+Everything below the threshold is left off.  My Unmonitored stuff is high enough to show up on the list.
+The V18 is an electrical booster on the heat pump (it was cold-ish on this day).
 
 ## Automated daily email
 
